@@ -1,5 +1,5 @@
 asgiref==3.7.2
-crispy-bootstrap4==2023.1
+crispy-bootstrap4==2026.2
 Django==5.0.1
 django-crispy-forms==2.1
 gunicorn==26.0.0
