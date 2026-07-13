@@ -1,6 +1,6 @@
 asgiref==3.7.2
 crispy-bootstrap4==2023.1
-Django==5.0.1
+Django==6.0.7
 django-crispy-forms==2.1
 gunicorn==26.0.0
 packaging==26.2
